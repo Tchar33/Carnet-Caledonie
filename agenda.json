@@ -43,17 +43,16 @@
    "nom": "Marché municipal de Boulari",
    "commune": "Mont-Dore",
    "jours": [
-    3,
     4,
     5,
     6,
     0
    ],
-   "h": "Matin, jusqu’à midi (ouverture 5h ou 6h selon la source)",
-   "note": "Face à la marina de Boulari. Les articles consultés (2021) donnent « mercredi–dimanche » ou « mardi–dimanche » : à confirmer.",
-   "src": "https://www.lnc.nc/print/1330643",
-   "srcLabel": "Les Nouvelles Calédoniennes (2021)",
-   "fiab": "a-confirmer",
+   "h": "Jeudi au samedi 6h30–13h30 · dimanche 6h–12h",
+   "note": "Face à la marina de Boulari. Pas d’horaires indiqués du lundi au mercredi.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-municipal-de-la-ville-du-mont-dore-mont-dore-fr-4050917/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
    "lat": -22.23193,
    "lng": 166.52477
   },
@@ -91,16 +90,18 @@
   },
   {
    "id": "bourail",
-   "nom": "Marché de Bourail",
+   "nom": "Marché de Bourail (halle)",
    "commune": "Bourail",
    "jours": [
-    2
+    3,
+    5,
+    6
    ],
-   "h": "Mardi (horaires non relevés)",
-   "note": "Marché de proximité hebdomadaire (Sud Tourisme) ; la Chambre d’agriculture cite un marché le mardi.",
-   "src": "https://www.lnc.nc/print/1427221",
-   "srcLabel": "Sud Tourisme / Les Nouvelles Calédoniennes",
-   "fiab": "a-confirmer",
+   "h": "Vendredi et samedi 6h–13h · mercredi 7h–11h",
+   "note": "À la halle, au nord du village.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-marie-denise-velayoudon-de-bourail-bourail-fr-4050910/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
    "lat": -21.56498,
    "lng": 165.49559
   },
@@ -109,41 +110,46 @@
    "nom": "Marché de La Foa",
    "commune": "La Foa",
    "jours": [
+    5,
     6
    ],
-   "h": "Samedi matin",
-   "note": "Place Guillermet. Relevé en 2021 : à confirmer.",
-   "src": "https://www.lnc.nc/print/1330643",
-   "srcLabel": "Les Nouvelles Calédoniennes (2021)",
-   "fiab": "a-confirmer",
+   "h": "Vendredi et samedi, 7h–13h",
+   "note": "Place du marché municipal.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-la-foa-la-foa-fr-3914361/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
    "lat": -21.70852,
    "lng": 165.82497,
    "zone": true
   },
   {
    "id": "moindou",
-   "nom": "Marché de Moindou",
+   "nom": "Marché des Palmiers de Mwarhûu",
    "commune": "Moindou",
-   "jours": [],
-   "h": "Premier dimanche du mois",
-   "note": "Relevé en 2021 : à confirmer.",
-   "src": "https://www.lnc.nc/print/1330621",
-   "srcLabel": "Les Nouvelles Calédoniennes (2021)",
-   "fiab": "a-confirmer",
-   "lat": -21.69236,
-   "lng": 165.67642,
-   "zone": true
+   "jours": [
+    5
+   ],
+   "h": "Vendredi, 8h–12h",
+   "note": "Place du marché du village.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-des-palmiers-de-mwarhuu-moindou-fr-3914496/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -21.69524,
+   "lng": 165.679868
   },
   {
    "id": "boulouparis",
-   "nom": "Marchés associatifs de Boulouparis",
+   "nom": "Marché communal Les Terminalias",
    "commune": "Boulouparis",
-   "jours": [],
-   "h": "Marchés de Tomo, des Terminalias et de Ouaya (jours non précisés)",
-   "note": "Relevé en 2021 : à confirmer.",
-   "src": "https://www.lnc.nc/print/1330621",
-   "srcLabel": "Les Nouvelles Calédoniennes (2021)",
-   "fiab": "a-confirmer",
+   "jours": [
+    6,
+    0
+   ],
+   "h": "Samedi et dimanche, 8h–12h",
+   "note": "Sur la RT1, à côté de la salle de musculation. D’autres marchés associatifs existent à Tomo et Ouaya.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-communal-les-terminalias-boulouparis-fr-5410958/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
    "lat": -21.95679,
    "lng": 166.14027
   },
@@ -191,10 +197,10 @@
     6,
     5
    ],
-   "h": "Unia et Goro : samedi matin · Waho : vendredi 8h–midi",
-   "note": "Relevé en 2021 : à confirmer.",
-   "src": "https://www.lnc.nc/print/1330643",
-   "srcLabel": "Les Nouvelles Calédoniennes (2021)",
+   "h": "Waho : vendredi 8h–12h (légendes : lundi et vendredi) · Unia et Goro : samedi matin",
+   "note": "Marché communal de Waho sur la route de Touaourou. Unia et Goro relevés en 2021 : à confirmer.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-waho-yate-fr-3914437/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme / presse",
    "fiab": "a-confirmer",
    "lat": -22.1607,
    "lng": 166.94319,
@@ -269,13 +275,14 @@
    "nom": "Marché de Hienghène",
    "commune": "Hienghène",
    "jours": [
+    2,
     5
    ],
-   "h": "Vendredi, 7h–12h (un autre jour possible)",
-   "note": "La fiche officielle est partiellement lisible : à confirmer.",
-   "src": "https://sg.newcaledonia.travel/offers/marche-de-hienghene-hienghene-en-sg-3914975",
+   "h": "Mardi et vendredi, 7h–12h",
+   "note": "",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-hienghene-hienghene-fr-3914975/",
    "srcLabel": "Nouvelle-Calédonie Tourisme",
-   "fiab": "a-confirmer",
+   "fiab": "confirme",
    "lat": -20.69337,
    "lng": 164.9428
   },
@@ -298,6 +305,163 @@
    "lat": -20.91588,
    "lng": 167.26378,
    "zone": true
+  },
+  {
+   "id": "poya",
+   "nom": "Marché de Poya",
+   "commune": "Poya",
+   "jours": [
+    2,
+    5
+   ],
+   "h": "Mardi et vendredi, 6h–12h",
+   "note": "Près de la mairie.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-poya-poya-fr-3914955/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -21.34461,
+   "lng": 165.15736
+  },
+  {
+   "id": "poindimie",
+   "nom": "Marché de Poindimié",
+   "commune": "Poindimié",
+   "jours": [
+    3,
+    5,
+    6
+   ],
+   "h": "Mercredi, vendredi et samedi, 6h–12h",
+   "note": "Au centre du village, à la mairie.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-poindimie-poindimie-fr-3913866/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -20.93817,
+   "lng": 165.33344
+  },
+  {
+   "id": "touho",
+   "nom": "Marché de Touho",
+   "commune": "Touho",
+   "jours": [
+    3,
+    5
+   ],
+   "h": "Mercredi et vendredi, 7h–12h",
+   "note": "Près de la mairie.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-touho-touho-fr-3914692/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -20.77967,
+   "lng": 165.23869
+  },
+  {
+   "id": "kone",
+   "nom": "Marché de Koné",
+   "commune": "Koné",
+   "jours": [
+    3,
+    5,
+    6
+   ],
+   "h": "Mercredi, vendredi et samedi, 6h–12h",
+   "note": "Au village, près de la mairie.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-kone-kone-fr-3914199/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -21.05974,
+   "lng": 164.8655
+  },
+  {
+   "id": "poum",
+   "nom": "Marché de Poum",
+   "commune": "Poum",
+   "jours": [
+    3
+   ],
+   "h": "Mercredi, 6h–12h",
+   "note": "Près de la mairie, sur le site du festival de musique Shaxabign.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-poum-poum-fr-3913676/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -20.23164,
+   "lng": 164.0237
+  },
+  {
+   "id": "kaala",
+   "nom": "Marché de Kaala-Gomen",
+   "commune": "Kaala-Gomen",
+   "jours": [
+    3,
+    6
+   ],
+   "h": "Mercredi et samedi, 6h–12h",
+   "note": "Au centre du village, à la mairie.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-kaala-gomen-kaala-gomen-fr-3914700/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -20.6671,
+   "lng": 164.39719
+  },
+  {
+   "id": "houailou",
+   "nom": "Marché de Houaïlou",
+   "commune": "Houaïlou",
+   "jours": [
+    5
+   ],
+   "h": "Vendredi, 6h–12h",
+   "note": "Près de la mairie.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-houailou-houailou-fr-3915177/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -21.27772,
+   "lng": 165.62519
+  },
+  {
+   "id": "ponerihouen",
+   "nom": "Marché de Ponérihouen",
+   "commune": "Ponérihouen",
+   "jours": [
+    5
+   ],
+   "h": "Vendredi, 7h–16h",
+   "note": "En bord de rivière, devant la mairie.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-ponerihouen-ponerihouen-fr-3915258/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -21.07094,
+   "lng": 165.402
+  },
+  {
+   "id": "canala",
+   "nom": "Marché de Canala",
+   "commune": "Canala",
+   "jours": [
+    5
+   ],
+   "h": "Vendredi, 8h–16h (la description dit aussi mercredi)",
+   "note": "À la mairie. Paiement en espèces uniquement.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-canala-canala-fr-3915194/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -21.52211,
+   "lng": 165.96401
+  },
+  {
+   "id": "ouegoa",
+   "nom": "Marché de Ouégoa",
+   "commune": "Ouégoa",
+   "jours": [
+    5
+   ],
+   "h": "Vendredi, 6h–12h",
+   "note": "Devant la mairie.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-de-ouegoa-ouegoa-fr-3913545/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "lat": -20.3441,
+   "lng": 164.4397
   }
  ],
  "evenements": [
@@ -678,29 +842,6 @@
    "annuel": false,
    "lat": -21.66698,
    "lng": 165.77593,
-   "zone": true
-  },
-  {
-   "id": "a00",
-   "titre": "BNC Tennis Open",
-   "type": "sport",
-   "commune": "Nouméa",
-   "lieu": "Ouen Toro",
-   "d": "",
-   "f": "",
-   "mois": [
-    1,
-    2,
-    3
-   ],
-   "h": "Janvier–Mars",
-   "desc": "Tournoi ATP.",
-   "src": "https://www.nouvellecaledonie.travel/activites/cultures/evenements-incontournables/",
-   "srcLabel": "Nouvelle-Calédonie Tourisme (calendrier 2026, dates 2027 à confirmer)",
-   "fiab": "a-confirmer",
-   "annuel": true,
-   "lat": -22.27128,
-   "lng": 166.43943,
    "zone": true
   },
   {
@@ -1430,26 +1571,187 @@
    "zone": true
   },
   {
-   "id": "a35",
+   "id": "littoral",
    "titre": "Fête du Littoral",
    "type": "fete",
    "commune": "Maré",
    "lieu": "Tribu d’Eni",
-   "d": "",
-   "f": "",
+   "d": "2026-12-04",
+   "f": "2026-12-06",
    "mois": [
-    11,
     12
    ],
-   "h": "Novembre–Décembre",
-   "desc": "Produits de la mer et trail de Maré.",
-   "src": "https://www.nouvellecaledonie.travel/activites/cultures/evenements-incontournables/",
-   "srcLabel": "Nouvelle-Calédonie Tourisme (calendrier 2026, dates 2027 à confirmer)",
+   "h": "",
+   "desc": "Chaque année début décembre : pêcheurs et clans du sud mettent en valeur les richesses de la mer. Dates à confirmer.",
+   "src": "https://www.newcaledonia.travel/offers/coastal-festival-mare-en-4050925/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
    "fiab": "a-confirmer",
-   "annuel": true,
+   "annuel": false,
    "lat": -21.54733,
    "lng": 167.87788,
    "zone": true
+  },
+  {
+   "id": "trail-mare",
+   "titre": "Trail Air Calédonie de Maré",
+   "type": "sport",
+   "commune": "Maré",
+   "lieu": "Tribu d’Eni",
+   "d": "2026-12-12",
+   "f": "2026-12-12",
+   "mois": [
+    12
+   ],
+   "h": "",
+   "desc": "Trail avec parcours de la famille au chronométré. Le trail a lieu d’habitude le même week-end que la Fête du Littoral : le 12 décembre est à confirmer.",
+   "src": "https://www.newcaledonia.travel/offers/air-caledonie-trail-mare-en-6224571/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "a-confirmer",
+   "annuel": false,
+   "lat": -21.54733,
+   "lng": 167.87788,
+   "zone": true
+  },
+  {
+   "id": "bnc",
+   "titre": "BNC Tennis Open",
+   "type": "sport",
+   "commune": "Nouméa",
+   "lieu": "Courts du Ouen-Toro",
+   "d": "2027-01-03",
+   "f": "2027-01-09",
+   "mois": [
+    1
+   ],
+   "h": "",
+   "desc": "Tournoi professionnel Challenger de Nouméa. Dates à confirmer (l’édition 2026 s’est jouée du 4 au 10 janvier).",
+   "src": "https://www.newcaledonia.travel/offers/bnc-tennis-open-noumea-en-6331496/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "indicatif",
+   "annuel": false,
+   "lat": -22.27128,
+   "lng": 166.43943,
+   "zone": true
+  },
+  {
+   "id": "kouaoua",
+   "titre": "Fête communale de Kouaoua",
+   "type": "fete",
+   "commune": "Kouaoua",
+   "lieu": "Lieu-dit Niminera",
+   "d": "2026-11-27",
+   "f": "2026-11-29",
+   "mois": [
+    11
+   ],
+   "h": "Dim. 29 nov. : 8h30–16h",
+   "desc": "Trois jours de concerts, chants, danses, une cinquantaine de stands et hébergements en tribu. Entrée libre.",
+   "src": "https://www.nouvellecaledonie.travel/offres/fete-communale-de-kouaoua-kouaoua-fr-5978079/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "annuel": false,
+   "lat": -21.39604,
+   "lng": 165.8285
+  },
+  {
+   "id": "broussard-md",
+   "titre": "Marché broussard du Mont-Dore (spécial)",
+   "type": "marche",
+   "commune": "Mont-Dore",
+   "lieu": "Marché municipal, face à la marina de Boulari",
+   "d": "2026-11-29",
+   "f": "2026-11-29",
+   "mois": [
+    11
+   ],
+   "h": "6h–12h",
+   "desc": "Produits locaux, spécialités et animations. Entrée gratuite.",
+   "src": "https://www.nouvellecaledonie.travel/offres/marche-broussard-mont-dore-mont-dore-fr-6931990/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "annuel": false,
+   "lat": -22.23193,
+   "lng": 166.52477
+  },
+  {
+   "id": "noel-bourail",
+   "titre": "Grand marché local et gourmand de Bourail – spécial Noël",
+   "type": "marche",
+   "commune": "Bourail",
+   "lieu": "Place Rolly",
+   "d": "2026-12-04",
+   "f": "2026-12-04",
+   "mois": [
+    12
+   ],
+   "h": "16h–20h",
+   "desc": "Marché de Noël familial : père Noël à 18h, illuminations à 19h30, restauration sur place. Gratuit.",
+   "src": "https://www.nouvellecaledonie.travel/offres/le-grand-marche-local-gourmand-de-bourail-special-noel-bourail-fr-6853955/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "annuel": false,
+   "lat": -21.56803,
+   "lng": 165.49752
+  },
+  {
+   "id": "kunie-quais",
+   "titre": "Marché Kunié – Quai Jules Ferry",
+   "type": "marche",
+   "commune": "Nouméa",
+   "lieu": "Les Quais Ferry",
+   "d": "2026-12-05",
+   "f": "2026-12-05",
+   "mois": [
+    12
+   ],
+   "h": "dès 8h",
+   "desc": "Marché sur les quais pour faire découvrir l’Île des Pins : artisans, producteurs et spécialités. Gratuit.",
+   "src": "https://www.nouvellecaledonie.travel/offres/market-kunie-quai-jules-ferry-noumea-fr-6840318/",
+   "srcLabel": "Nouvelle-Calédonie Tourisme",
+   "fiab": "confirme",
+   "annuel": false,
+   "lat": -22.2712,
+   "lng": 166.4388
+  },
+  {
+   "id": "grandir",
+   "titre": "Pourquoi grandir ? (spectacle)",
+   "type": "spectacle",
+   "commune": "Nouméa",
+   "lieu": "Théâtre de l’Île",
+   "d": "2026-12-05",
+   "f": "2026-12-05",
+   "mois": [
+    12
+   ],
+   "h": "18h",
+   "desc": "Billets de 1 700 à 2 500 F.",
+   "src": "https://evasion.nc/evenements/",
+   "srcLabel": "evasion.nc",
+   "fiab": "indicatif",
+   "annuel": false,
+   "lat": -22.2655,
+   "lng": 166.4309
+  },
+  {
+   "id": "bohème",
+   "titre": "Marché nocturne bohème",
+   "type": "marche",
+   "commune": "Nouméa",
+   "lieu": "Art Factory",
+   "d": "2026-12-03",
+   "f": "2026-12-03",
+   "mois": [
+    12
+   ],
+   "h": "soir",
+   "desc": "Créateurs, artisans et objets vintage.",
+   "src": "https://la1ere.franceinfo.fr/nouvellecaledonie/l-agenda-sorties-du-27-novembre-au-3-decembre-2026-black-friday-portes-ouvertes-a-la-caserne-bailly-chemins-sonores-et-fetes-dans-le-nord-1759773.html",
+   "srcLabel": "La 1ère",
+   "fiab": "indicatif",
+   "annuel": false,
+   "lat": -22.2713,
+   "lng": 166.4394
   }
  ]
 }
