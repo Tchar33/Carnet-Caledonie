@@ -215,7 +215,7 @@ body:not(.ttc) #mw .ctl,body:not(.ttc) #mw #hm,body:not(.ttc) #mw #tb,body:not(.
 <dialog id="jdlg"><div style="font-weight:700;font-size:18px;margin-bottom:6px">📅 Journal des visites</div>
 <div class="row" style="margin-bottom:6px"><button class="alt" id="j_ord">↓ Plus récents d’abord</button><button class="alt" id="j_alb">📷 Avec album</button></div>
 <div id="jbody"></div><div class="row"><button id="j_x">Fermer</button></div></dialog>
-<div id="home"><div class="hm-in"><div><div class="hm-k">🌴 Carnet Calédonie</div><div class="hm-s">Nouvelle-Calédonie · le voyage de Louis</div><div class="hm-hi">Bienvenue ! Touchez une case pour commencer.</div></div>
+<div id="home"><div class="hm-in"><div><div class="hm-k">🌴 Carnet Calédonie</div><div class="hm-s">Nouvelle-Calédonie · le voyage de Louis</div><div class="hm-hi">Bienvenue ! Touchez une case pour commencer.</div></div><div id="nv" style="display:none;background:rgba(255,255,255,.92);color:#1b2a1f;border-radius:12px;padding:10px 12px;margin:0 0 10px;font-size:14px;box-shadow:0 1px 4px rgba(0,0,0,.2)"></div>
 <div><div class="hm-h">Le voyage</div><div class="hm-grid">
 <button class="hm-b" data-go="voyage"><span class="e">🧭</span><span><b>Voyage Louis NC</b><small>Mes étapes, mes photos et mes lieux préférés</small></span></button>
 <button class="hm-b" data-go="carte"><span class="e">🗺️</span><span><b>Carte de la Nouvelle-Calédonie</b><small>Tous les lieux à découvrir sur la carte</small></span></button></div>
@@ -901,5 +901,15 @@ $('kok').onclick=async()=>{$('kerr').textContent='Vérification…';await tryCod
 render();setView('map');openHome();startFam();
 try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js')}catch(e){}
 </script>
+<script>(function(){try{var box=document.getElementById('nv');if(!box)return;var K='carnet-nc-new';
+fetch('nouveautes.json?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+if(!j||!j.date||!j.msg)return;var seen='';try{seen=localStorage.getItem(K)||''}catch(e){}
+if(seen===j.date)return;
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var d=j.date.split('-').reverse().join('/');
+box.innerHTML='<b>\ud83c\udd95 Nouveautés · '+esc(d)+'</b><div style="margin-top:4px">'+esc(j.msg)+'</div>'+(j.liens||[]).map(function(l){return'<div><a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a></div>'}).join('')+'<div style="text-align:right;margin-top:6px"><button id="nvok" style="padding:5px 12px;border-radius:8px;border:0;background:#2e8b57;color:#fff">Vu</button></div>';
+box.style.display='block';
+document.getElementById('nvok').onclick=function(){try{localStorage.setItem(K,j.date)}catch(e){}box.style.display='none'}
+}).catch(function(){})}catch(e){}})();</script>
 </body>
 </html>
