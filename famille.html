@@ -222,6 +222,7 @@ body:not(.ttc) #mw .ctl,body:not(.ttc) #mw #hm,body:not(.ttc) #mw #tb,body:not(.
 <div class="hm-h" style="margin-top:14px">Pour découvrir et préparer</div><div class="hm-grid">
 <button class="hm-b" data-go="culture"><span class="e">🪶</span><span><b>Culture et histoire kanak</b><small>Coutume, histoire, langues, traditions</small></span></button>
 <button class="hm-b" data-go="conseils"><span class="e">🧳</span><span><b>Conseils de voyage</b><small>Avant le départ, sur place, santé</small></span></button>
+<button class="hm-b" data-go="faune"><span class="e">🦜</span><span><b>Faune et flore</b><small>Espèces uniques, sur terre et en mer</small></span></button>
 <button class="hm-b" data-go="activites"><span class="e">🏝️</span><span><b>Activités en NC</b><small>Visites, mer, randonnée, prestataires</small></span></button></div>
 <div class="hm-f"><button data-go="monnaie">💱 Monnaie</button><button data-go="aide">❓ Aide</button></div></div></div></div>
 <div id="chap"><div class="chh"><button class="alt" id="chap_h">← Accueil</button><b id="chap_t"></b></div><div id="chap_b"></div></div>
@@ -689,7 +690,7 @@ if(t.dataset.e2){openForm(+t.dataset.e2);return}
 if(t.dataset.j){const p=P.find(x=>x.id==t.dataset.j);if(!p)return;setView('map');if(map)map.jumpTo({center:[p.lng,p.lat],zoom:Math.max(map.getZoom(),13)});showCard(p)}};
 /* ===== ACCUEIL, CHAPITRES, FILTRES ===== */
 let MODE='voyage',CH='',onlyShared=false,SEG='m';
-const CHAPT={culture:['🪶','Culture et histoire kanak'],conseils:['🧳','Conseils de voyage'],activites:['🏝️','Activités en NC']};
+const CHAPT={culture:['🪶','Culture et histoire kanak'],conseils:['🧳','Conseils de voyage'],activites:['🏝️','Activités en NC'],faune:['🦜','Faune et flore']};
 function openHome(){$('chap').style.display='none';$('pc').style.display='none';$('home').style.display='block'}
 function setMode(m){MODE=m;document.body.classList.toggle('carte',m==='carte');$('home').style.display='none';$('chap').style.display='none';$('pc').style.display='none';render();setView('map');if(m==='carte'&&map)map.jumpTo({center:[165.6,-21.3],zoom:6})}
 async function chapOpen(k){CH=k;SUB='';$('home').style.display='none';$('chap').style.display='block';$('chap').scrollTop=0;$('chap_t').textContent=CHAPT[k][0]+' '+CHAPT[k][1];$('chap_b').innerHTML='<div class="meta">Chargement…</div>';
