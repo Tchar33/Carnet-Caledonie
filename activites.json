@@ -175,7 +175,7 @@
   {
    "id": "scubaddict",
    "name": "Scub'Addict",
-   "place": "Nouvelle-Calédonie (voir le site pour le lieu de départ)",
+   "place": "La Roche Percée, Bourail (base nautique)",
    "cat": "plongee",
    "summary": "Club de plongée : explorations, baptême et formations FFESSM, location et gonflage.",
    "phones": [
@@ -212,7 +212,10 @@
    ],
    "checked": "2026-11-24",
    "source": "http://scubaddict.nc",
-   "srcLabel": "le site du prestataire"
+   "srcLabel": "le site du prestataire",
+   "lat": -21.61427,
+   "lng": 165.46094,
+   "approx": true
   },
   {
    "id": "abyss-plongee",
@@ -1360,7 +1363,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.94319,
+   "lat": -22.1607,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "association-e-nga-ta-vuu",
@@ -1373,7 +1380,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.94319,
+   "lat": -22.1607,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "association-netoro",
@@ -1387,7 +1398,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.94319,
+   "lat": -22.1607,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "au-vieux-grimoire",
@@ -1400,7 +1415,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "cargo-des-arts",
@@ -1413,7 +1432,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "distillerie-du-soleil",
@@ -1426,7 +1449,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "la-butineuse",
@@ -1452,7 +1479,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "off-road-adventure-nc",
@@ -1517,7 +1548,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "camp-des-kaoris",
@@ -1549,7 +1584,11 @@
    "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
    "notes": [
     "La page carte du PDF indique aussi le 75 32 31 : essayez les deux."
-   ]
+   ],
+   "lng": 166.94319,
+   "lat": -22.1607,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "camping-nekite",
@@ -1563,7 +1602,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.94319,
+   "lat": -22.1607,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "camping-port-boise",
@@ -1608,7 +1651,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.94319,
+   "lat": -22.1607,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "camping-des-bois-du-sud",
@@ -1660,7 +1707,11 @@
    "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
    "notes": [
     "La page carte du PDF indique aussi le 76 29 59 : essayez les deux."
-   ]
+   ],
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "les-cases-de-plum",
@@ -1691,7 +1742,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "quietude",
@@ -1718,7 +1773,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.94319,
+   "lat": -22.1607,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "va-vau-hebergement",
@@ -1731,7 +1790,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "hotel-le-vallon-dore",
@@ -1748,7 +1811,11 @@
    "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
    "notes": [
     "La page carte du PDF indique aussi le 44 94 64 : essayez les deux."
-   ]
+   ],
+   "lng": 166.52326,
+   "lat": -22.22984,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "kanua-tera-ecolodge",
@@ -1790,7 +1857,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52354,
+   "lat": -22.23141,
+   "approx": true
   },
   {
    "id": "restaurant-la-popotte",
@@ -1803,7 +1873,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.52354,
+   "lat": -22.23141,
+   "approx": true
   },
   {
    "id": "table-d-hote-du-grand-bleu",
@@ -1833,7 +1906,11 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Grand Sud » de Sud Tourisme"
+   "srcLabel": "la carte « Grand Sud » de Sud Tourisme",
+   "lng": 166.94319,
+   "lat": -22.1607,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "atchu-nautique",
@@ -1849,7 +1926,11 @@
    "email": "atchu-tourisme@mls.nc",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.4882,
+   "lat": -22.6716,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "deep-nature-spa-ile-des-pins",
@@ -2029,7 +2110,11 @@
    "email": "atchu-tourisme@mls.nc",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.4882,
+   "lat": -22.6716,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "camping-des-rouleaux",
@@ -2094,7 +2179,11 @@
    "email": "louloujosse9@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.4882,
+   "lat": -22.6716,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "chez-lylone",
@@ -2107,7 +2196,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.44399,
+   "lat": -22.66194,
+   "approx": true
   },
   {
    "id": "chez-raphaela-et-william",
@@ -2142,7 +2234,11 @@
    "email": "jacquesapikaoua712@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.4882,
+   "lat": -22.6716,
+   "approx": true,
+   "zone": true
   },
   {
    "id": "gite-nataiwatch",
