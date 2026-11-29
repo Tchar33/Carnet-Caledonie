@@ -834,6 +834,7 @@ if(t==='turn')return'Tournez '+d+n;
 return'Continuez '+(d||'tout droit')+n}
 async function fetchRoute(f,t,mode){const prof={car:'routed-car',bike:'routed-bike',foot:'routed-foot'}[mode];
 const q=f.lng+','+f.lat+';'+t.lng+','+t.lat+'?overview=full&geometries=geojson&steps=true';
+if(window.NativeRouter&&typeof NativeRouter.route==='function'){try{let r=await NativeRouter.route(f.lat,f.lng,t.lat,t.lng,mode);if(typeof r==='string')r=JSON.parse(r);if(r&&r.code==='Ok'&&r.routes&&r.routes[0])return r.routes[0]}catch(e){}}
 const urls=['https://routing.openstreetmap.de/'+prof+'/route/v1/driving/'+q];if(mode==='car')urls.push('https://router.project-osrm.org/route/v1/driving/'+q);
 for(const u of urls){try{const r=await fetch(u);const j=await r.json();if(j.code==='Ok'&&j.routes&&j.routes[0])return j.routes[0]}catch(e){}}return null}
 const nb=h=>{const b=$('nb');b.style.display='block';b.innerHTML=h};

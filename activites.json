@@ -273,7 +273,10 @@
    "source": "https://babou-plongee.com",
    "srcLabel": "la brochure plongée de Nouvelle-Calédonie Tourisme",
    "facebook": "https://www.facebook.com/Babou.Cote.Ocean/",
-   "email": "info@babou-plongee.com"
+   "email": "info@babou-plongee.com",
+   "lng": 164.9919,
+   "lat": -20.69243,
+   "approx": true
   },
   {
    "id": "ouest-corail",
@@ -289,7 +292,10 @@
    "source": "https://ouest-corail.nc",
    "srcLabel": "la brochure plongée de Nouvelle-Calédonie Tourisme",
    "facebook": "https://www.facebook.com/ouestcorailnc/",
-   "email": "contact@ouest-corail.nc"
+   "email": "contact@ouest-corail.nc",
+   "lat": -21.60869,
+   "lng": 165.3867,
+   "approx": true
   },
   {
    "id": "blue-caledonia-diving",
@@ -367,7 +373,10 @@
    ],
    "email": "astiphane@yahoo.fr",
    "checked": "2026-11-24",
-   "srcLabel": "la brochure plongée de Nouvelle-Calédonie Tourisme"
+   "srcLabel": "la brochure plongée de Nouvelle-Calédonie Tourisme",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "kunie-scuba-center",
@@ -479,7 +488,10 @@
    "checked": "2026-11-24",
    "source": "https://passionlagon.nc",
    "srcLabel": "la brochure plongée de Nouvelle-Calédonie Tourisme",
-   "facebook": "https://www.facebook.com/poepassionlagon/"
+   "facebook": "https://www.facebook.com/poepassionlagon/",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "tieti-diving",
@@ -572,7 +584,10 @@
    ],
    "also": [
     "lf-sorties"
-   ]
+   ],
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "pocquereux-randonnees",
@@ -611,7 +626,10 @@
    ],
    "also": [
     "lf-sorties"
-   ]
+   ],
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "far-west-ranch-deva",
@@ -653,7 +671,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/nature-preservee/randonnees-a-cheval/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/nature-preservee/randonnees-a-cheval/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 164.86147,
+   "lat": -21.06158,
+   "approx": true
   },
   {
    "id": "centre-equestre-de-paita",
@@ -664,7 +685,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/nature-preservee/randonnees-a-cheval/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/nature-preservee/randonnees-a-cheval/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.36161,
+   "lat": -22.12918,
+   "approx": true
   },
   {
    "id": "yala-ranch",
@@ -702,7 +726,10 @@
    ],
    "also": [
     "lf-sorties"
-   ]
+   ],
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "poe-fun-loc",
@@ -754,7 +781,10 @@
    ],
    "notes": [
     "Tarifs publiés en 2026 sur la fiche officielle : à confirmer auprès du prestataire."
-   ]
+   ],
+   "lat": -21.60869,
+   "lng": 165.3867,
+   "approx": true
   },
   {
    "id": "chez-joss-kayak",
@@ -769,7 +799,10 @@
    "listing": "https://www.nouvellecaledonie.travel/offres/chez-joss-kayak-bourail-fr-5527696/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/offres/chez-joss-kayak-bourail-fr-5527696/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "deva-s-bike",
@@ -783,7 +816,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 165.36453,
+   "lat": -21.59939,
+   "approx": true
   },
   {
    "id": "aventure-pulsion",
@@ -846,7 +882,10 @@
    "listing": "https://www.nouvellecaledonie.travel/offres/terraventure-nord-canala-fr-4119085/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/offres/terraventure-nord-canala-fr-4119085/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 165.96401,
+   "lat": -21.52211,
+   "approx": true
   },
   {
    "id": "association-odyssee",
@@ -857,7 +896,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 165.33344,
+   "lat": -20.93817,
+   "approx": true
   },
   {
    "id": "camping-de-dallas",
@@ -882,7 +924,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 164.90111,
+   "lat": -21.1214,
+   "approx": true
   },
   {
    "id": "zavy-loisirs-locations",
@@ -893,7 +938,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 167.26378,
+   "lat": -20.91588,
+   "approx": true
   },
   {
    "id": "centre-d-animation-nautique-de-hnaipole",
@@ -904,7 +952,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 167.26378,
+   "lat": -20.91588,
+   "approx": true
   },
   {
    "id": "canio",
@@ -915,7 +966,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.56507,
+   "lat": -20.59877,
+   "approx": true
   },
   {
    "id": "accueil-en-tribu-xwacoo",
@@ -926,7 +980,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.21562,
+   "lat": -21.61043,
+   "approx": true
   },
   {
    "id": "prony-s-paradise",
@@ -971,7 +1028,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/sports-de-glisse/kayak/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "dal-ocean",
@@ -989,7 +1049,10 @@
    "also": [
     "nm-croisieres",
     "nm-taxiboats"
-   ]
+   ],
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "abaca-croisieres",
@@ -1006,7 +1069,10 @@
    ],
    "also": [
     "nm-croisieres"
-   ]
+   ],
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "casy-express",
@@ -1020,7 +1086,10 @@
    "srcLabel": "l’annuaire officiel du tourisme",
    "phones": [
     "+687 79 32 60"
-   ]
+   ],
+   "lng": 166.84432,
+   "lat": -22.35527,
+   "approx": true
   },
   {
    "id": "imagine-yacht-charter",
@@ -1037,7 +1106,10 @@
    ],
    "also": [
     "nm-croisieres"
-   ]
+   ],
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "dimitri-waterprof",
@@ -1048,7 +1120,10 @@
    "listing": "https://www.sudtourisme.nc/laissez-vous-guider/inspirations/prestataires-dactivites/",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc/laissez-vous-guider/inspirations/prestataires-dactivites/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "glisse-attitude",
@@ -1059,7 +1134,10 @@
    "listing": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/tous-les-prestataires-dactivites-nautiques/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/activites/lagon-paradisiaque/tous-les-prestataires-dactivites-nautiques/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "vakarm-kite-school",
@@ -1076,7 +1154,10 @@
    ],
    "also": [
     "nm-nautique"
-   ]
+   ],
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "locajet",
@@ -1096,7 +1177,10 @@
    ],
    "also": [
     "nm-nautique"
-   ]
+   ],
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "mabo-jet",
@@ -1133,7 +1217,10 @@
    "listing": "https://www.nouvellecaledonie.travel/offres/tina-bikes-noumea-fr-6469807/",
    "checked": "2026-11-24",
    "source": "https://www.nouvellecaledonie.travel/offres/tina-bikes-noumea-fr-6469807/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "caledonia-canyoning",
@@ -1144,7 +1231,10 @@
    "listing": "https://www.sudtourisme.nc/laissez-vous-guider/inspirations/prestataires-dactivites/",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc/laissez-vous-guider/inspirations/prestataires-dactivites/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "la-belle-verte-canopy-tours",
@@ -1169,7 +1259,10 @@
    "listing": "https://www.sudtourisme.nc/laissez-vous-guider/inspirations/prestataires-dactivites/",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc/laissez-vous-guider/inspirations/prestataires-dactivites/",
-   "srcLabel": "l’annuaire officiel du tourisme"
+   "srcLabel": "l’annuaire officiel du tourisme",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "noumea-skydive",
@@ -1203,7 +1296,10 @@
    "srcLabel": "l’annuaire officiel du tourisme",
    "phones": [
     "+687 53 41 99"
-   ]
+   ],
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "haut-vol",
@@ -1220,7 +1316,10 @@
    ],
    "also": [
     "nm-loisirs"
-   ]
+   ],
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "association-do-vee",
@@ -1737,7 +1836,10 @@
    "email": "resaidp@deepnature.fr",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.5128,
+   "lat": -22.56467,
+   "approx": true
   },
   {
    "id": "ile-des-pins-plaisance",
@@ -1752,7 +1854,10 @@
    "email": "iledespinsplaisance@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.44128,
+   "lat": -22.65576,
+   "approx": true
   },
   {
    "id": "kou-bugny-excursions",
@@ -1786,7 +1891,10 @@
    "email": "willamgarcon@hotmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.4882,
+   "lat": -22.6716,
+   "approx": true
   },
   {
    "id": "mana-nautique-transport",
@@ -1802,7 +1910,10 @@
    "email": "resa@mananautique.nc",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.4882,
+   "lat": -22.6716,
+   "approx": true
   },
   {
    "id": "neutomo-excursion",
@@ -1818,7 +1929,10 @@
    "email": "jyakoume@yahoo.fr",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.4882,
+   "lat": -22.6716,
+   "approx": true
   },
   {
    "id": "edmond-location",
@@ -1834,7 +1948,10 @@
    "email": "edmond-location@live.fr",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.43372,
+   "lat": -22.65041,
+   "approx": true
   },
   {
    "id": "kuu-oro",
@@ -1848,7 +1965,10 @@
    "email": "kuu_oro@yahoo.fr",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.44128,
+   "lat": -22.65576,
+   "approx": true
   },
   {
    "id": "tranex",
@@ -1862,7 +1982,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.45052,
+   "lat": -22.5897,
+   "approx": true
   },
   {
    "id": "atchu-camping",
@@ -1909,7 +2032,10 @@
    "email": "nicolekoteureu@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lat": -22.54674,
+   "lng": 167.42883,
+   "approx": true
   },
   {
    "id": "camping-chez-emile",
@@ -1969,7 +2095,10 @@
    "email": "willamgarcon@hotmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.4882,
+   "lat": -22.6716,
+   "approx": true
   },
   {
    "id": "gite-les-3-banians",
@@ -2000,7 +2129,10 @@
    "email": "nataiwatch@lagoon.nc",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lat": -22.66194,
+   "lng": 167.44399,
+   "approx": true
   },
   {
    "id": "hotel-kodjeue",
@@ -2052,7 +2184,10 @@
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
    "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
-   "web": "https://www.marriott.com/ilpse"
+   "web": "https://www.marriott.com/ilpse",
+   "lng": 167.5128,
+   "lat": -22.56467,
+   "approx": true
   },
   {
    "id": "oure-lodge-beach-resort",
@@ -2067,7 +2202,10 @@
    "email": "resa@ourelodge.nc",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lat": -22.66194,
+   "lng": 167.44399,
+   "approx": true
   },
   {
    "id": "relais-de-kuberka",
@@ -2081,7 +2219,10 @@
    "email": "kuberka@mls.nc",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.44128,
+   "lat": -22.65576,
+   "approx": true
   },
   {
    "id": "snack-le-kohu",
@@ -2111,7 +2252,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Île des Pins » de Sud Tourisme"
+   "srcLabel": "la carte « Île des Pins » de Sud Tourisme",
+   "lng": 167.52402,
+   "lat": -22.57761,
+   "approx": true
   },
   {
    "id": "ouenghi-sports-aventures",
@@ -2125,7 +2269,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.12142,
+   "lat": -21.88805,
+   "approx": true
   },
   {
    "id": "golf-de-la-ouenghi",
@@ -2154,7 +2301,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "jackaroo-surf-camp",
@@ -2170,7 +2320,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.14558,
+   "lat": -21.9569,
+   "approx": true
   },
   {
    "id": "bouts-d-brousse",
@@ -2183,7 +2336,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "distillerie-de-bouloupari",
@@ -2196,7 +2352,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "lb-vanille",
@@ -2209,7 +2368,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "la-cotonniere",
@@ -2225,7 +2387,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lat": -21.81154,
+   "lng": 166.02506,
+   "approx": true
   },
   {
    "id": "oasis-56",
@@ -2239,7 +2404,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "aire-amenagee-du-wharf-de-tomo",
@@ -2252,7 +2420,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.14558,
+   "lat": -21.9569,
+   "approx": true
   },
   {
    "id": "camping-de-la-plage-de-bourake",
@@ -2265,7 +2436,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "maeva-i-ouitchambo",
@@ -2279,7 +2453,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lat": -21.81154,
+   "lng": 166.02506,
+   "approx": true
   },
   {
    "id": "te-mana-lodge-tomo",
@@ -2293,7 +2470,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.14558,
+   "lat": -21.9569,
+   "approx": true
   },
   {
    "id": "un-temps-pour-soi",
@@ -2306,7 +2486,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "oua-ya-lodge",
@@ -2319,7 +2502,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.06543,
+   "lat": -21.90128,
+   "approx": true
   },
   {
    "id": "le-java-rusa",
@@ -2353,7 +2539,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "les-paillottes-de-la-ouenghi",
@@ -2366,7 +2555,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.12142,
+   "lat": -21.88805,
+   "approx": true
   },
   {
    "id": "gite-bourake-bay",
@@ -2383,7 +2575,10 @@
    "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
    "notes": [
     "La brochure indique le 93 58 00, la liste de la carte le 92 58 00 : essayez les deux."
-   ]
+   ],
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "gite-du-bois-noir",
@@ -2396,7 +2591,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "eco-gite-de-la-ouatchoue",
@@ -2426,7 +2624,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.12142,
+   "lat": -21.88805,
+   "approx": true
   },
   {
    "id": "la-case-de-bouloup",
@@ -2439,7 +2640,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "o-tentic",
@@ -2452,7 +2656,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "la-table-d-en-haut",
@@ -2465,7 +2672,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.06543,
+   "lat": -21.90128,
+   "approx": true
   },
   {
    "id": "marina-pizza",
@@ -2478,7 +2688,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.06543,
+   "lat": -21.90128,
+   "approx": true
   },
   {
    "id": "les-delices-de-louison",
@@ -2491,7 +2704,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "petit-resto-gros-la-cale",
@@ -2504,7 +2720,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "air-paradise-poe",
@@ -2517,7 +2736,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.3867,
+   "lat": -21.60869,
+   "approx": true
   },
   {
    "id": "cap-ulm-centre-air-passion",
@@ -2530,7 +2752,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.3867,
+   "lat": -21.60869,
+   "approx": true
   },
   {
    "id": "vertical-lagon",
@@ -2559,7 +2784,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.36453,
+   "lat": -21.59939,
+   "approx": true
   },
   {
    "id": "alize-l",
@@ -2575,7 +2803,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.3867,
+   "lat": -21.60869,
+   "approx": true
   },
   {
    "id": "nekweta-taxi-boat",
@@ -2591,7 +2822,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.4589,
+   "lat": -21.61532,
+   "approx": true
   },
   {
    "id": "scub-addict",
@@ -2604,7 +2838,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.3867,
+   "lat": -21.60869,
+   "approx": true
   },
   {
    "id": "djebel-car",
@@ -2617,7 +2854,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "navette-bourail-shuttle-service",
@@ -2631,7 +2871,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "cinema-de-bourail",
@@ -2660,7 +2903,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.36453,
+   "lat": -21.59939,
+   "approx": true
   },
   {
    "id": "domaine-de-deva",
@@ -2673,7 +2919,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.36453,
+   "lat": -21.59939,
+   "approx": true
   },
   {
    "id": "exclusif-golf-deva",
@@ -2686,7 +2935,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.36453,
+   "lat": -21.59939,
+   "approx": true
   },
   {
    "id": "gina-vanille",
@@ -2700,7 +2952,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "les-bergers-de-dreamland",
@@ -2730,7 +2985,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "gite-de-la-vallee",
@@ -2759,7 +3017,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "gite-le-cheratof",
@@ -2804,7 +3065,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "le-clos-de-gouaro",
@@ -2929,7 +3193,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "camping-de-poe",
@@ -2996,7 +3263,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.3867,
+   "lat": -21.60869,
+   "approx": true
   },
   {
    "id": "hotel-de-poe",
@@ -3066,7 +3336,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.3867,
+   "lat": -21.60869,
+   "approx": true
   },
   {
    "id": "poe-chambre-d-hotes",
@@ -3079,7 +3352,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.3867,
+   "lat": -21.60869,
+   "approx": true
   },
   {
    "id": "au-p-tit-gourmet",
@@ -3092,7 +3368,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "chez-marco-co",
@@ -3170,7 +3449,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.36453,
+   "lat": -21.59939,
+   "approx": true
   },
   {
    "id": "le-sweet-cafe",
@@ -3183,7 +3465,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "o-fada",
@@ -3244,7 +3529,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "snack-le-relais",
@@ -3257,7 +3545,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Bourail » de Sud Tourisme"
+   "srcLabel": "la carte « Bourail » de Sud Tourisme",
+   "lng": 165.49752,
+   "lat": -21.56803,
+   "approx": true
   },
   {
    "id": "ostreiculture-de-boulouparis",
@@ -3267,7 +3558,10 @@
    "summary": "Huîtres, vente chez le producteur.",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "elevage-d-holothuries",
@@ -3277,7 +3571,10 @@
    "summary": "Élevage d’holothuries (bêches-de-mer).",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "ferme-aquacole-de-la-ouenghi",
@@ -3290,7 +3587,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "aigue-marine-aquaculture",
@@ -3304,7 +3604,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "seafarm",
@@ -3317,7 +3620,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Boulouparis » de Sud Tourisme (PDF)",
+   "lng": 166.04772,
+   "lat": -21.8654,
+   "approx": true
   },
   {
    "id": "aito-charter",
@@ -3330,7 +3636,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "aventure-marine",
@@ -3343,7 +3652,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "az-nautisme",
@@ -3356,7 +3668,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "bayou-croisieres",
@@ -3369,7 +3684,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "dollygrace",
@@ -3382,7 +3700,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "dream-yacht-charter",
@@ -3395,7 +3716,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "kuare",
@@ -3408,7 +3732,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "le-tour-de-cote",
@@ -3421,7 +3748,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "marine-expeditions",
@@ -3434,7 +3764,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "nirvana-charter",
@@ -3447,7 +3780,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "noumea-yacht-services",
@@ -3460,7 +3796,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "offrods-charter",
@@ -3473,7 +3812,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "pacific-blue",
@@ -3486,7 +3828,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "taka-croisieres",
@@ -3499,7 +3844,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "te-fetia",
@@ -3512,7 +3860,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "blue-lagoon-taxi-boat",
@@ -3525,7 +3876,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "coconut",
@@ -3538,7 +3892,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "colleen-excursions",
@@ -3551,7 +3908,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "coral-palms",
@@ -3564,7 +3924,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "mary-d",
@@ -3593,7 +3956,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "noumea-excursions",
@@ -3606,7 +3972,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "taxiboat-ile-aux-canards",
@@ -3651,7 +4020,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "grand-casino",
@@ -3664,7 +4036,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "bingo",
@@ -3693,7 +4068,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "escape-game-noumea",
@@ -3706,7 +4084,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "laser-game-evolution",
@@ -3735,7 +4116,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "theatre-de-poche",
@@ -3764,7 +4148,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "helisud",
@@ -3777,7 +4164,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "skydream",
@@ -3790,7 +4180,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "ecole-de-voile-vmg",
@@ -3819,7 +4212,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "long-island-fishing",
@@ -3832,7 +4228,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "noumea-kite-school",
@@ -3845,7 +4244,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "le-ponton",
@@ -3874,7 +4276,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "aquazur",
@@ -3888,7 +4293,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "sp8ce",
@@ -3901,7 +4309,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)"
+   "srcLabel": "la carte « Nouméa » de Sud Tourisme (PDF, 2023)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "ile-aux-canards-location-de-materiel",
@@ -3930,7 +4341,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "garden-golf-de-dumbea",
@@ -3991,7 +4405,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "family-park",
@@ -4021,7 +4438,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "le-bali",
@@ -4035,7 +4455,10 @@
    "email": "bthairiver@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "gite-dumbeananda",
@@ -4049,7 +4472,10 @@
    "email": "dumbeananda@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "les-chalets-du-col",
@@ -4062,7 +4488,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "domaine-de-la-couveliere",
@@ -4076,7 +4505,10 @@
    "email": "domaine.couveliere@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "gite-le-panoramique",
@@ -4090,7 +4522,10 @@
    "email": "contact@gitelepanoramique.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "oasis-des-possibles-nc",
@@ -4105,7 +4540,10 @@
    "email": "oasisdespossiblesnc@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "domaine-de-la-ferme-d-erambere",
@@ -4123,7 +4561,10 @@
    "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
    "notes": [
     "La carte et la brochure donnent des numéros différents (77 74 20 d’un côté, 75 63 31 ou 30 20 21 de l’autre) : essayez-les."
-   ]
+   ],
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "gite-tour-du-monde",
@@ -4138,7 +4579,10 @@
    "web": "https://tour-du-monde.nc",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "rica",
@@ -4152,7 +4596,10 @@
    "email": "ricaeventnc@gmail.com",
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "gaia-pacific",
@@ -4184,7 +4631,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.46716,
+   "lat": -22.20899,
+   "approx": true
   },
   {
    "id": "ab-location-location-de-vehicules",
@@ -4213,7 +4663,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "amarent-location-de-vehicules",
@@ -4226,7 +4679,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "avis-location-de-vehicules",
@@ -4239,7 +4695,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "bd-location-location-de-vehicules",
@@ -4252,7 +4711,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "hertz-location-de-vehicules",
@@ -4265,7 +4727,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "loca-g-m-location-de-vehicules",
@@ -4278,7 +4743,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "loca-rent-location-de-vehicules",
@@ -4291,7 +4759,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "noumea-rider-location-de-vehicules",
@@ -4304,7 +4775,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "point-rouge-location-de-vehicules",
@@ -4317,7 +4791,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "sixt-location-de-vehicules",
@@ -4330,7 +4807,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "visa-location-location-de-vehicules",
@@ -4343,7 +4823,10 @@
    ],
    "checked": "2026-11-24",
    "source": "https://www.sudtourisme.nc",
-   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)"
+   "srcLabel": "la carte « Dumbéa » de Sud Tourisme (PDF)",
+   "lng": 166.43943,
+   "lat": -22.27128,
+   "approx": true
   },
   {
    "id": "kunie-car",
@@ -4357,7 +4840,10 @@
    "email": "kuniecar@gmail.com",
    "checked": "2026-11-24",
    "srcLabel": "la carte « Île des Pins » 2026 de Sud Tourisme (PDF)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lat": -22.66194,
+   "lng": 167.44399,
+   "approx": true
   },
   {
    "id": "camping-chez-nadine",
@@ -4371,7 +4857,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « Île des Pins » 2026 de Sud Tourisme (PDF)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 167.44128,
+   "lat": -22.65576,
+   "approx": true
   },
   {
    "id": "camping-n-go",
@@ -4439,7 +4928,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "transport-nemouare-ginette",
@@ -4452,7 +4944,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "l-air-de-rien",
@@ -4465,7 +4960,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "association-des-femmes-de-la-tribu-de-table-unio",
@@ -4479,7 +4977,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "caledonia-birds",
@@ -4492,7 +4993,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "meresaaba-rando",
@@ -4505,7 +5009,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "la-brousse-en-fl-anerie",
@@ -4518,7 +5025,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "sarramea-randonnees",
@@ -4531,7 +5041,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "la-petite-ferme",
@@ -4544,7 +5057,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "ferme-auberge-de-pierrat",
@@ -4558,7 +5074,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "centre-aquatique-le-grand-bleu",
@@ -4571,7 +5090,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "caledonian-wake-park",
@@ -4584,7 +5106,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "chez-elise",
@@ -4598,7 +5123,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "chez-marie-georgette",
@@ -4612,7 +5140,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "chez-doudouce",
@@ -4625,7 +5156,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "le-clos-dore",
@@ -4638,7 +5172,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "equi-lodge-de-moindou",
@@ -4651,7 +5188,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "coco-s-house",
@@ -4664,7 +5204,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "auberge-historique-de-moindou",
@@ -4693,7 +5236,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "gite-wankos",
@@ -4706,7 +5252,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "gite-de-la-plage-de-tanguy",
@@ -4719,7 +5268,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "au-fil-de-l-eau",
@@ -4733,7 +5285,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "pop-farm",
@@ -4746,7 +5301,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "le-chalet-de-nily",
@@ -4759,7 +5317,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "gite-les-nautilus",
@@ -4773,7 +5334,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "le-petit-chalet-de-farino",
@@ -4834,7 +5398,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "farino-lodge",
@@ -4879,7 +5446,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "naina-park-resort",
@@ -4892,7 +5462,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "le-nirvana-oasis-de-tendea",
@@ -4921,7 +5494,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "le-corsica",
@@ -4966,7 +5542,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "le-baroudeur",
@@ -4979,7 +5558,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "la-tavola",
@@ -5008,7 +5590,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "le-jasmin",
@@ -5037,7 +5622,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "le-fautaua",
@@ -5066,7 +5654,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "pizza-brousse",
@@ -5095,7 +5686,10 @@
    ],
    "checked": "2026-11-24",
    "srcLabel": "la carte « La Foa » de Sud Tourisme (PDF, 2024)",
-   "source": "https://www.sudtourisme.nc"
+   "source": "https://www.sudtourisme.nc",
+   "lng": 165.82497,
+   "lat": -21.70852,
+   "approx": true
   },
   {
    "id": "hotel-drehu-village",
