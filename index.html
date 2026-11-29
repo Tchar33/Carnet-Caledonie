@@ -222,7 +222,8 @@ body:not(.ttc) #mw .ctl,body:not(.ttc) #mw #hm,body:not(.ttc) #mw #tb,body:not(.
 <button class="hm-b" data-go="culture"><span class="e">🪶</span><span><b>Culture et histoire kanak</b><small>Coutume, histoire, langues, traditions</small></span></button>
 <button class="hm-b" data-go="conseils"><span class="e">🧳</span><span><b>Conseils de voyage</b><small>Avant le départ, sur place, santé</small></span></button>
 <button class="hm-b" data-go="faune"><span class="e">🦜</span><span><b>Faune et flore</b><small>Espèces uniques, sur terre et en mer</small></span></button>
-<button class="hm-b" data-go="activites"><span class="e">🏝️</span><span><b>Activités en NC</b><small>Visites, mer, randonnée, prestataires</small></span></button></div>
+<button class="hm-b" data-go="activites"><span class="e">🏝️</span><span><b>Activités en NC</b><small>Visites, mer, randonnée, prestataires</small></span></button>
+<button class="hm-b" data-go="evenements"><span class="e">📅</span><span><b>Évènements à venir</b><small>Marchés, fêtes et festivals par date et lieu</small></span></button></div>
 <div class="hm-f"><button data-go="monnaie">💱 Monnaie</button><button data-go="aide">❓ Aide</button></div></div></div></div>
 <div id="chap"><div class="chh"><button class="alt" id="chap_h">← Accueil</button><b id="chap_t"></b></div><div id="chap_b"></div></div>
 <dialog id="tdlg"><div class="fh"><b>Outils</b></div>
@@ -426,7 +427,7 @@ function openFiche(id){PENDF=id;chapOpen('activites')}
 function showSentierOnMap(id){const f=sentFeat(id);if(!f)return;setMode(MODE);if(map){const c=f.geometry.coordinates;let a=[1e9,1e9,-1e9,-1e9];c.forEach(x=>{a=[Math.min(a[0],x[0]),Math.min(a[1],x[1]),Math.max(a[2],x[0]),Math.max(a[3],x[1])]});map.fitBounds([[a[0],a[1]],[a[2],a[3]]],{padding:50,duration:0});showSentier(f)}}
 async function loadConnus(){try{if(!map||HAVE_K)return;const r=await fetch('connus.json');if(!r.ok)return;const j=await r.json();KT=j.k;
 const feats=j.d.map(q=>{const k=KT[q[2]];KCOUNT[k[2]]=(KCOUNT[k[2]]||0)+1;return{type:'Feature',geometry:{type:'Point',coordinates:[q[0],q[1]]},properties:{k:q[2],n:q[3],a:q[4],p:q[5],w:q[6],h:q[7],d:q[8]||'',g:k[2],z:k[3],i:'k'+q[2]}}});
-try{const ra=await fetch('activites.json');if(ra.ok){const A=await ra.json();ACT=A;A.categories.forEach(c=>{const L=A.providers.filter(p=>p.cat===c.id&&p.lat!=null);if(!L.length)return;const ki=KT.length;KT.push([c.title,c.emoji,'activites',11]);
+try{const ra=await fetch('activites.json');if(ra.ok){const A=await ra.json();ACT=A;A.categories.forEach(c=>{const L=A.providers.filter(p=>p.cat===c.id&&p.lat!=null&&!p.zone);if(!L.length)return;const ki=KT.length;KT.push([c.title,c.emoji,'activites',11]);
 L.forEach(p=>{const f={type:'Feature',geometry:{type:'Point',coordinates:[p.lng,p.lat]},properties:{k:ki,n:p.name,a:(p.place||'')+(p.approx?' (position approximative)':''),p:(p.phones||[])[0]||'',w:provLinks(p),h:p.hours||'',d:'',g:'activites',z:11,i:'k'+ki,pid:p.id}};feats.push(f);ACTF[p.id]=f;KCOUNT.activites=(KCOUNT.activites||0)+1})})}}catch(e){}
 KT.forEach((k,i)=>{if(!map.hasImage('k'+i))map.addImage('k'+i,kIcon(k[1],GCOL[k[2]]||'#7f8c8d'),{pixelRatio:2})});
 map.addSource('k',{type:'geojson',data:{type:'FeatureCollection',features:feats}});
@@ -689,10 +690,11 @@ if(t.dataset.e2){openForm(+t.dataset.e2);return}
 if(t.dataset.j){const p=P.find(x=>x.id==t.dataset.j);if(!p)return;setView('map');if(map)map.jumpTo({center:[p.lng,p.lat],zoom:Math.max(map.getZoom(),13)});showCard(p)}};
 /* ===== ACCUEIL, CHAPITRES, FILTRES ===== */
 let MODE='voyage',CH='',onlyShared=false,SEG='m';
-const CHAPT={culture:['🪶','Culture et histoire kanak'],conseils:['🧳','Conseils de voyage'],activites:['🏝️','Activités en NC'],faune:['🦜','Faune et flore']};
+const CHAPT={culture:['🪶','Culture et histoire kanak'],conseils:['🧳','Conseils de voyage'],activites:['🏝️','Activités en NC'],faune:['🦜','Faune et flore'],evenements:['📅','Évènements à venir']};
 function openHome(){$('chap').style.display='none';$('pc').style.display='none';$('home').style.display='block'}
 function setMode(m){MODE=m;document.body.classList.toggle('carte',m==='carte');$('home').style.display='none';$('chap').style.display='none';$('pc').style.display='none';render();setView('map');if(m==='carte'&&map)map.jumpTo({center:[165.6,-21.3],zoom:6})}
 async function chapOpen(k){CH=k;SUB='';$('home').style.display='none';$('chap').style.display='block';$('chap').scrollTop=0;$('chap_t').textContent=CHAPT[k][0]+' '+CHAPT[k][1];$('chap_b').innerHTML='<div class="meta">Chargement…</div>';
+if(k==='evenements'){await evtLoad();evtRender();return}
 if(!INF){try{const r=await fetch('infos.json');if(!r.ok)throw 0;INF=await r.json()}catch(e){$('chap_b').innerHTML='<div class="meta">Contenu indisponible pour le moment (connexion nécessaire la première fois).</div>';return}}
 if(CH==='activites'&&!ACT){try{const ra=await fetch('activites.json');if(ra.ok)ACT=await ra.json()}catch(e){}}
 chapRender('')}
@@ -703,7 +705,7 @@ const offers=(p.offers||[]).map(g=>'<div style="font-weight:700;margin-top:8px">
 const notes=(p.notes||[]).length?'<ul style="padding-left:18px;margin:6px 0">'+p.notes.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul>':'';
 const also=(p.also||[]).map(id=>{const c=ACT.categories.find(x=>x.id===id);return c?c.emoji+' '+c.title:''}).filter(Boolean);
 const src=p.source?'<a href="'+esc(p.source)+'" target="_blank" rel="noopener">'+esc(p.srcLabel||'le site du prestataire')+'</a>':esc(p.srcLabel||'le site du prestataire');
-return'<div class="card" id="prov_'+esc(p.id)+'" style="margin:8px 0"><b>'+esc(p.name)+'</b><div class="meta">📍 '+esc(p.place||'')+(p.approx?' · position approximative':'')+'</div><div style="margin:6px 0">'+esc(p.summary||'')+'</div>'+(also.length?'<div class="meta">Aussi : '+also.map(esc).join(' · ')+'</div>':'')+(p.hours?'<div class="meta">🕒 '+esc(p.hours)+'</div>':'')+
+return'<div class="card" id="prov_'+esc(p.id)+'" style="margin:8px 0"><b>'+esc(p.name)+'</b><div class="meta">📍 '+esc(p.place||'')+(p.zone?' · centre de la commune (position approximative)':p.approx?' · position approximative':'')+'</div><div style="margin:6px 0">'+esc(p.summary||'')+'</div>'+(also.length?'<div class="meta">Aussi : '+also.map(esc).join(' · ')+'</div>':'')+(p.hours?'<div class="meta">🕒 '+esc(p.hours)+'</div>':'')+
 '<div class="row">'+btn+'</div><div class="row">'+linksL(provLinks(p))+'</div>'+(offers?'<details><summary class="meta" style="margin-top:6px">Prestations et tarifs</summary>'+offers+notes+'</details>':'')+
 '<div class="meta" style="margin-top:6px">Relevé le '+esc(frD(p.checked,{day:'numeric',month:'long',year:'numeric'}))+' d’après '+src+'. Tarifs et horaires à confirmer auprès du prestataire.</div></div>'}
 let SUB='';
@@ -732,9 +734,45 @@ const i=$('chap_q');i.oninput=()=>{const p=i.selectionStart;chapRender(i.value);
 if(PENDF){const e2=$('fi_'+PENDF);PENDF=null;if(e2&&e2.scrollIntoView)e2.scrollIntoView({block:'start'})}
 if(PEND){const el=$('prov_'+PEND);if(el){PEND=null;if(el.scrollIntoView)el.scrollIntoView({block:'start'})}}}
 function openProvider(pid){PEND=pid;chapOpen('activites')}
+
+/* ===== ÉVÈNEMENTS À VENIR ===== */
+let AG=null,EVT='venir',EVD=-1,EVQ='';
+const JRS=['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
+const FIAB={confirme:['✔️','source officielle'],indicatif:['≈','indicatif'],'a-confirmer':['⚠️','à confirmer']};
+function evIso(d){const x=new Date();return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
+function evFr(d,o){return new Date(d+'T12:00:00').toLocaleDateString('fr-FR',o)}
+function evWhen(x){if(!x.d)return x.h||'';const a=evFr(x.d,{weekday:'short',day:'numeric',month:'long'});if(x.f&&x.f!==x.d)return'Du '+evFr(x.d,{day:'numeric',month:'long'})+' au '+evFr(x.f,{day:'numeric',month:'long',year:'numeric'});return a.charAt(0).toUpperCase()+a.slice(1)+' '+new Date(x.d+'T12:00:00').getFullYear()}
+function evCard(x,isM){const fb=FIAB[x.fiab]||FIAB['a-confirmer'];
+const when=isM?(x.h||''):evWhen(x)+(x.d&&x.h?' · '+x.h:'');
+const days=isM&&x.jours&&x.jours.length?'<div class="meta">'+[1,2,3,4,5,6,0].filter(j=>x.jours.includes(j)).map(j=>JRS[j]).join(' ')+'</div>':'';
+const t=isM?x.nom:x.titre,pl=[x.lieu,x.commune].filter(Boolean).join(', ');
+return'<div class="card" style="margin:8px 0"><b>'+esc(t)+'</b><div class="meta">🗓️ '+esc(when)+'</div>'+days+'<div class="meta">📍 '+esc(pl)+(x.zone?' · position approximative (commune)':'')+'</div>'+((isM?x.note:x.desc)?'<div style="margin:6px 0">'+esc(isM?x.note:x.desc)+'</div>':'')+
+'<div class="row">'+(x.lat!=null?'<button class="alt" data-ev="'+esc(x.id)+'">📍 Carte</button>':'')+'</div><div class="meta" style="margin-top:6px">'+fb[0]+' '+fb[1]+' · <a href="'+esc(x.src)+'" target="_blank" rel="noopener">'+esc(x.srcLabel)+'</a>. À confirmer avant de vous déplacer.</div></div>'}
+async function evtLoad(){if(AG)return;try{const r=await fetch('agenda.json');if(r.ok)AG=await r.json()}catch(e){}}
+function evtRender(){const b=$('chap_b');if(!AG){b.innerHTML='<div class="meta">Contenu indisponible pour le moment (connexion nécessaire la première fois).</div>';return}
+const tab=(k,l)=>'<button class="'+(EVT===k?'':'alt')+'" data-et="'+k+'" style="margin:2px">'+l+'</button>';
+let h='<div class="row">'+tab('venir','📅 À venir')+tab('marches','🧺 Marchés')+tab('annuel','🔁 Chaque année')+'</div>';
+const Q=EVQ.toLowerCase().trim(),has=x=>!Q||JSON.stringify(x).toLowerCase().includes(Q);
+h+='<input id="ev_q" placeholder="🔍 Commune, nom, type…" value="'+esc(EVQ)+'" style="margin:8px 0">';
+const today=evIso();let body='';
+if(EVT==='venir'){const L=AG.evenements.filter(x=>!x.annuel&&has(x));
+const dated=L.filter(x=>x.d&&(x.f||x.d)>=today).sort((a,c)=>a.d<c.d?-1:a.d>c.d?1:0),und=L.filter(x=>!x.d);
+let mo='';dated.forEach(x=>{const m=evFr(x.d,{month:'long',year:'numeric'});if(m!==mo){mo=m;body+='<div class="sec-t" style="text-transform:capitalize">'+esc(m)+'</div>'}body+=evCard(x,false)});
+if(und.length)body+='<div class="sec-t">Date à confirmer</div>'+und.map(x=>evCard(x,false)).join('');
+if(!body)body='<div class="meta">Aucun évènement à venir ne correspond.</div>'}
+else if(EVT==='marches'){const d0=new Date().getDay();
+h+='<div class="row">'+[[-1,'Tous'],[d0,'Aujourd’hui'],[1,'Lun'],[2,'Mar'],[3,'Mer'],[4,'Jeu'],[5,'Ven'],[6,'Sam'],[0,'Dim']].map(([d,l],i)=>'<button class="'+(EVD===d&&(i!==1||true)?'':'alt')+'" data-ed="'+d+'" style="margin:2px;padding:4px 10px">'+l+'</button>').join('')+'</div>';
+const L=AG.marches.filter(x=>has(x)&&(EVD<0||x.jours.includes(EVD)));
+body=L.length?L.map(x=>evCard(x,true)).join(''):'<div class="meta">Aucun marché ce jour-là dans la liste.</div>';
+if(EVD>=0)body+='<div class="meta">Les marchés dont le jour n’est pas précisé ne sont affichés que sous « Tous ».</div>'}
+else{const m0=new Date().getMonth()+1,L=AG.evenements.filter(x=>x.annuel&&has(x)).sort((a,c)=>((a.mois[0]-m0+12)%12)-((c.mois[0]-m0+12)%12));
+body='<div class="meta" style="margin-bottom:6px">Rendez-vous récurrents, classés à partir du mois en cours. Seuls les mois sont connus : dates exactes à confirmer.</div>'+L.map(x=>'<div class="card" style="margin:8px 0"><b>'+esc(x.titre)+'</b><div class="meta">🗓️ '+esc(x.h)+' · 📍 '+esc([x.lieu,x.commune].filter(Boolean).join(', '))+'</div><div style="margin:6px 0">'+esc(x.desc)+'</div><div class="row"><button class="alt" data-ev="'+esc(x.id)+'">📍 Carte</button></div><div class="meta" style="margin-top:6px">⚠️ à confirmer · <a href="'+esc(x.src)+'" target="_blank" rel="noopener">'+esc(x.srcLabel)+'</a></div></div>').join('')}
+h+=body+'<div class="meta" style="margin-top:16px">Mis à jour le '+esc(evFr(AG.maj,{day:'numeric',month:'long',year:'numeric'}))+'. '+esc(AG.avertissement)+'</div>';
+b.innerHTML=h;const i=$('ev_q');i.oninput=()=>{const p=i.selectionStart;EVQ=i.value;evtRender();const n=$('ev_q');n.focus();try{n.setSelectionRange(p,p)}catch(x){}}}
+function evtMap(id){let it=null;if(AG)[].concat(AG.marches,AG.evenements).forEach(x=>{if(x.id===id)it=x});if(!it||it.lat==null)return;setMode(MODE);if(map)map.jumpTo({center:[it.lng,it.lat],zoom:it.zone?11:15})}
 function showProviderOnMap(pid){let lat,lng;const f=ACTF[pid];if(f){lng=f.geometry.coordinates[0];lat=f.geometry.coordinates[1]}else if(ACT)ACT.providers.forEach(p=>{if(p.id===pid){lat=p.lat;lng=p.lng}});
 if(lat==null)return;setMode(MODE);if(map){map.jumpTo({center:[lng,lat],zoom:14});if(f)showKnown(f)}}
-$('chap_b').onclick=e=>{const t=e.target.closest('[data-sub]');if(t){SUB=t.dataset.sub;chapRender('');$('chap').scrollTop=0;return}const b=e.target.closest('button[data-pv]');if(b)showProviderOnMap(b.dataset.pv);const b2=e.target.closest('button[data-ps]');if(b2)showSentierOnMap(b2.dataset.ps);if(e.target.closest('button[data-pl]'))showLangues()};
+$('chap_b').onclick=e=>{const te=e.target.closest('[data-et]');if(te){EVT=te.dataset.et;evtRender();return}const td=e.target.closest('[data-ed]');if(td){EVD=+td.dataset.ed;evtRender();return}const be=e.target.closest('button[data-ev]');if(be){evtMap(be.dataset.ev);return}const t=e.target.closest('[data-sub]');if(t){SUB=t.dataset.sub;chapRender('');$('chap').scrollTop=0;return}const b=e.target.closest('button[data-pv]');if(b)showProviderOnMap(b.dataset.pv);const b2=e.target.closest('button[data-ps]');if(b2)showSentierOnMap(b2.dataset.ps);if(e.target.closest('button[data-pl]'))showLangues()};
 $('home').onclick=e=>{const b=e.target.closest('[data-go]');if(!b)return;const g=b.dataset.go;
 if(g==='voyage'||g==='carte')setMode(g);else if(CHAPT[g])chapOpen(g);else if(g==='monnaie')fxOpen();else if(g==='aide')$('zh').onclick()};
 $('chap_h').onclick=()=>{if(SUB&&!($('chap_q')&&$('chap_q').value)){SUB='';chapRender('');$('chap').scrollTop=0}else openHome()};$('hm').onclick=openHome;$('tH').onclick=openHome;
